@@ -1,0 +1,40 @@
+{
+  "generated_from": "paper_support CSV tables",
+  "figures": [
+    {
+      "file": "README.md",
+      "size_bytes": 751,
+      "sha256": "de185049b314abb44fc1982442a19960e838505616bbb0b0c5f31b47cd4c5c3a"
+    },
+    {
+      "file": "fig1_backlog_over_time.svg",
+      "size_bytes": 40353,
+      "sha256": "0de890629e9e3f5d945212a878467d16b331edf2df4d352ad50f607b8975fb70"
+    },
+    {
+      "file": "fig2_weekly_tax.svg",
+      "size_bytes": 7607,
+      "sha256": "c1837e541b85efd88a46490793767d3fe418b692f296718efb77ab34155534a8"
+    },
+    {
+      "file": "fig3_dust_vs_normal.svg",
+      "size_bytes": 3131,
+      "sha256": "ad90f6d805795c7dba673741fa7c0fd2a1321b384e38e25aed06704780123018"
+    },
+    {
+      "file": "fig4_tax_threshold_blocks.svg",
+      "size_bytes": 2572,
+      "sha256": "92153e069eaf52611fc0f37182ae074c848d96163a4ceb7dc3a920a8be52edb6"
+    },
+    {
+      "file": "fig5_est_weight_quantiles.svg",
+      "size_bytes": 3114,
+      "sha256": "9c879ac79b394a380fd2b60cb1f9356d7a718ea09f12857fa613451ab133c235"
+    },
+    {
+      "file": "fig6_top_tax_blocks_table.svg",
+      "size_bytes": 5784,
+      "sha256": "adb5e993d17bf602167c0482efdb82a405ff9dd83758f6a349137af0c9f8cd65"
+    }
+  ]
+}

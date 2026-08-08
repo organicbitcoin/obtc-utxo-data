@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Blocks Above REAP Tax Thresholds">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222} .axis{stroke:#333;stroke-width:1} .grid{stroke:#ddd;stroke-width:1} .label{font-size:13px}.small{font-size:11px}.title{font-size:18px;font-weight:700}.note{font-size:12px;fill:#555}</style>
+<rect width="900" height="540" fill="white"/>
+<text x="450.0" y="28" text-anchor="middle" class="title">Blocks Above REAP Tax Thresholds</text>
+<line x1="90" y1="455.0" x2="840" y2="455.0" class="grid"/>
+<text x="82" y="459.0" text-anchor="end" class="small">0</text>
+<line x1="90" y1="375.0" x2="840" y2="375.0" class="grid"/>
+<text x="82" y="379.0" text-anchor="end" class="small">58,477</text>
+<line x1="90" y1="295.0" x2="840" y2="295.0" class="grid"/>
+<text x="82" y="299.0" text-anchor="end" class="small">116,955</text>
+<line x1="90" y1="215.0" x2="840" y2="215.0" class="grid"/>
+<text x="82" y="219.0" text-anchor="end" class="small">175,432</text>
+<line x1="90" y1="135.0" x2="840" y2="135.0" class="grid"/>
+<text x="82" y="139.0" text-anchor="end" class="small">233,910</text>
+<line x1="90" y1="55.0" x2="840" y2="55.0" class="grid"/>
+<text x="82" y="59.0" text-anchor="end" class="small">292,388</text>
+<rect x="108.0" y="97.9" width="165.0" height="357.1" fill="#9467bd" opacity="0.88"/>
+<text x="190.5" y="475" text-anchor="middle" class="small">&gt;=1</text>
+<text x="190.5" y="91.9" text-anchor="middle" class="small">261,061</text>
+<rect x="291.0" y="371.8" width="165.0" height="83.2" fill="#9467bd" opacity="0.88"/>
+<text x="373.5" y="475" text-anchor="middle" class="small">&gt;=10</text>
+<text x="373.5" y="365.8" text-anchor="middle" class="small">60,828</text>
+<rect x="474.0" y="445.4" width="165.0" height="9.6" fill="#9467bd" opacity="0.88"/>
+<text x="556.5" y="475" text-anchor="middle" class="small">&gt;=100</text>
+<text x="556.5" y="439.4" text-anchor="middle" class="small">7,013</text>
+<rect x="657.0" y="454.1" width="165.0" height="0.9" fill="#9467bd" opacity="0.88"/>
+<text x="739.5" y="475" text-anchor="middle" class="small">&gt;=1000</text>
+<text x="739.5" y="448.1" text-anchor="middle" class="small">646</text>
+<line x1="90" y1="455" x2="840" y2="455" class="axis"/>
+<line x1="90" y1="55" x2="90" y2="455" class="axis"/>
+<text x="465.0" y="528" text-anchor="middle" class="label">Tax threshold (OBTC units)</text>
+<text x="18" y="255.0" transform="rotate(-90 18 255.0)" text-anchor="middle" class="label">Number of blocks</text>
+</svg>

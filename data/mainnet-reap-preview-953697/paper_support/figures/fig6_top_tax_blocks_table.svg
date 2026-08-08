@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330" role="img" aria-label="Top 5 Single-Block REAP Tax Spikes">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222} .axis{stroke:#333;stroke-width:1} .grid{stroke:#ddd;stroke-width:1} .label{font-size:13px}.small{font-size:11px}.title{font-size:18px;font-weight:700}.note{font-size:12px;fill:#555}</style>
+<rect width="940" height="330" fill="white"/>
+<text x="470.0" y="28" text-anchor="middle" class="title">Top 5 Single-Block REAP Tax Spikes</text>
+<rect x="55" y="80" width="95" height="34" fill="#f2f2f2" stroke="#ccc"/>
+<text x="142" y="102" text-anchor="end" class="small" font-weight="700">Height</text>
+<rect x="150" y="80" width="155" height="34" fill="#f2f2f2" stroke="#ccc"/>
+<text x="297" y="102" text-anchor="end" class="small" font-weight="700">Tax OBTC</text>
+<rect x="305" y="80" width="110" height="34" fill="#f2f2f2" stroke="#ccc"/>
+<text x="407" y="102" text-anchor="end" class="small" font-weight="700">Selected</text>
+<rect x="415" y="80" width="95" height="34" fill="#f2f2f2" stroke="#ccc"/>
+<text x="502" y="102" text-anchor="end" class="small" font-weight="700">Dust</text>
+<rect x="510" y="80" width="95" height="34" fill="#f2f2f2" stroke="#ccc"/>
+<text x="597" y="102" text-anchor="end" class="small" font-weight="700">Normal</text>
+<rect x="605" y="80" width="145" height="34" fill="#f2f2f2" stroke="#ccc"/>
+<text x="742" y="102" text-anchor="end" class="small" font-weight="700">Backlog</text>
+<rect x="55" y="114" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="142" y="136" text-anchor="end" class="small">1268690</text>
+<rect x="150" y="114" width="155" height="34" fill="white" stroke="#ddd"/>
+<text x="297" y="136" text-anchor="end" class="small">39,007.27</text>
+<rect x="305" y="114" width="110" height="34" fill="white" stroke="#ddd"/>
+<text x="407" y="136" text-anchor="end" class="small">522</text>
+<rect x="415" y="114" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="502" y="136" text-anchor="end" class="small">266</text>
+<rect x="510" y="114" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="597" y="136" text-anchor="end" class="small">256</text>
+<rect x="605" y="114" width="145" height="34" fill="white" stroke="#ddd"/>
+<text x="742" y="136" text-anchor="end" class="small">3,057,721</text>
+<rect x="55" y="148" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="142" y="170" text-anchor="end" class="small">1340982</text>
+<rect x="150" y="148" width="155" height="34" fill="white" stroke="#ddd"/>
+<text x="297" y="170" text-anchor="end" class="small">29,226.23</text>
+<rect x="305" y="148" width="110" height="34" fill="white" stroke="#ddd"/>
+<text x="407" y="170" text-anchor="end" class="small">323</text>
+<rect x="415" y="148" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="502" y="170" text-anchor="end" class="small">67</text>
+<rect x="510" y="148" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="597" y="170" text-anchor="end" class="small">256</text>
+<rect x="605" y="148" width="145" height="34" fill="white" stroke="#ddd"/>
+<text x="742" y="170" text-anchor="end" class="small">1,962,489</text>
+<rect x="55" y="182" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="142" y="204" text-anchor="end" class="small">1330557</text>
+<rect x="150" y="182" width="155" height="34" fill="white" stroke="#ddd"/>
+<text x="297" y="204" text-anchor="end" class="small">27,796.95</text>
+<rect x="305" y="182" width="110" height="34" fill="white" stroke="#ddd"/>
+<text x="407" y="204" text-anchor="end" class="small">909</text>
+<rect x="415" y="182" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="502" y="204" text-anchor="end" class="small">653</text>
+<rect x="510" y="182" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="597" y="204" text-anchor="end" class="small">256</text>
+<rect x="605" y="182" width="145" height="34" fill="white" stroke="#ddd"/>
+<text x="742" y="204" text-anchor="end" class="small">5,586,002</text>
+<rect x="55" y="216" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="142" y="238" text-anchor="end" class="small">955905</text>
+<rect x="150" y="216" width="155" height="34" fill="white" stroke="#ddd"/>
+<text x="297" y="238" text-anchor="end" class="small">24,121.21</text>
+<rect x="305" y="216" width="110" height="34" fill="white" stroke="#ddd"/>
+<text x="407" y="238" text-anchor="end" class="small">256</text>
+<rect x="415" y="216" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="502" y="238" text-anchor="end" class="small">0</text>
+<rect x="510" y="216" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="597" y="238" text-anchor="end" class="small">256</text>
+<rect x="605" y="216" width="145" height="34" fill="white" stroke="#ddd"/>
+<text x="742" y="238" text-anchor="end" class="small">33,077,042</text>
+<rect x="55" y="250" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="142" y="272" text-anchor="end" class="small">1207172</text>
+<rect x="150" y="250" width="155" height="34" fill="white" stroke="#ddd"/>
+<text x="297" y="272" text-anchor="end" class="small">23,499.44</text>
+<rect x="305" y="250" width="110" height="34" fill="white" stroke="#ddd"/>
+<text x="407" y="272" text-anchor="end" class="small">1,270</text>
+<rect x="415" y="250" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="502" y="272" text-anchor="end" class="small">1,024</text>
+<rect x="510" y="250" width="95" height="34" fill="white" stroke="#ddd"/>
+<text x="597" y="272" text-anchor="end" class="small">246</text>
+<rect x="605" y="250" width="145" height="34" fill="white" stroke="#ddd"/>
+<text x="742" y="272" text-anchor="end" class="small">8,732,729</text>
+</svg>

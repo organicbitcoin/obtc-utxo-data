@@ -1,0 +1,30 @@
+{
+  "source_chain": "bitcoin-mainnet",
+  "analysis_network": "obtcmainnet",
+  "snapshot_height": 953697,
+  "snapshot_hash": "000000000000000000007d757abafccff42ee3f40ff19cfbd00e778b47be7a5a",
+  "generated_at": "2026-06-17T19:10:08.388810849Z",
+  "utxo_row_count": 165782759,
+  "reap_block_count": 391984,
+  "reap_start_height": 955713,
+  "first_reap_height": 955713,
+  "last_reap_height": 1347789,
+  "expired_inputs": 165782759,
+  "expired_amount_sat": 2004226187498542,
+  "selected_inputs": 165782759,
+  "tax_total_sat": 601292470684287,
+  "refund_total_sat": 1402933716814255,
+  "dust_tax_sat": 35205836872,
+  "normal_tax_sat": 601257264847415,
+  "max_remaining_backlog": 33095769,
+  "params": {
+    "tax_numerator": 30,
+    "tax_denominator": 100,
+    "dust_threshold_sat": 720,
+    "max_inputs": 256,
+    "dust_max_inputs": 1024,
+    "weight_budget": 400000
+  },
+  "per_block_file": "reap-preview-per-block-953697-000000000000000000007d757abafccff42ee3f40ff19cfbd00e778b47be7a5a.csv.gz",
+  "per_block_file_sha256": "378b6a8f2bca8ffb0f310e21c89eb345a59be850348e6fe7c61426e576c55610"
+}
