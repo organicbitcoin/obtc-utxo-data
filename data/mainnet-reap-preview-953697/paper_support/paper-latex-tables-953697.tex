@@ -1,0 +1,90 @@
+% OBTC REAP paper table snippets generated from verified 953697 paper_support data.
+% Copy individual tables into the paper as needed. Requires booktabs for best formatting.
+
+\begin{table}[ht]
+\centering
+\caption{Dataset and REAP parameters for the 953697 rehearsal snapshot.}
+\label{tab:obtc-reap-dataset}
+\begin{tabular}{lr}
+\toprule
+Item & Value \\
+\midrule
+Snapshot height & 953697 \\
+Live spendable UTXOs & 165,782,759 \\
+Snapshot amount & 20042261.87498542 OBTC \\
+REAP start height & 955713 \\
+Tax / dust threshold & 30\% / 720 sats \\
+Input caps & 256 normal, 1024 dust \\
+Weight budget & 400,000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{REAP liveness and weight-bound checks.}
+\label{tab:obtc-reap-liveness}
+\begin{tabular}{lr}
+\toprule
+Check & Result \\
+\midrule
+Selected inputs total & 165,782,759 \\
+Zero-selection blocks & 0 \\
+Backlog blocks with selected inputs $< 256$ & 0 \\
+Maximum estimated REAP weight & 253,948 \\
+Blocks above 400,000 estimated weight & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{REAP backlog clearing milestones under the no-renewal stress model.}
+\label{tab:obtc-reap-backlog}
+\begin{tabular}{lrrr}
+\toprule
+Backlog $\le$ & Height & Blocks & Days \\
+\midrule
+30000000 & 969214 & 13502 & 93.76 \\
+20000000 & 1028783 & 73071 & 507.44 \\
+10000000 & 1068654 & 112942 & 784.32 \\
+5000000 & 1094913 & 139201 & 966.67 \\
+1000000 & 1121393 & 165681 & 1150.56 \\
+0 & 1129583 & 173871 & 1207.44 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Dust load versus tax contribution.}
+\label{tab:obtc-reap-dust}
+\begin{tabular}{lr}
+\toprule
+Metric & Value \\
+\midrule
+Dust inputs & 73,613,792 \\
+Normal inputs & 92,168,967 \\
+Dust input share & 44.40\% \\
+Dust tax & 352.05836872 OBTC \\
+Dust tax share & 0.005855\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Top five single-block REAP tax spikes.}
+\label{tab:obtc-reap-top-tax}
+\begin{tabular}{lrrrr}
+\toprule
+Height & Tax OBTC & Selected & Dust & Normal \\
+\midrule
+1268690 & 39,007.27 & 522 & 266 & 256 \\
+1340982 & 29,226.23 & 323 & 67 & 256 \\
+1330557 & 27,796.95 & 909 & 653 & 256 \\
+955905 & 24,121.21 & 256 & 0 & 256 \\
+1207172 & 23,499.44 & 1270 & 1024 & 246 \\
+\bottomrule
+\end{tabular}
+\end{table}
